@@ -1,0 +1,176 @@
+{
+  "id": "tc_annex",
+  "label": "Contract T&C annex (Word)",
+  "filename": "tc_annex_contract.docx",
+  "doc_key": "58f7984f7da3a2f1",
+  "extraction_source": "claude-live",
+  "extraction": {
+    "meta": {
+      "customer": "Pellmoor Packaging Group",
+      "supplier": "Norvane Extrusion Systems",
+      "list_price_usd": null
+    },
+    "terms": {
+      "ld_present": {
+        "value": true,
+        "clause_ref": "5.1",
+        "page": 1,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.98
+      },
+      "ld_cap_pct": {
+        "value": 8,
+        "clause_ref": "5.1",
+        "page": 1,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.98
+      },
+      "liability_cap_pct": {
+        "value": 150,
+        "clause_ref": "5.2",
+        "page": 1,
+        "source_text": "Liability. The Seller's total liability under this Agreement is limited to 150% of the contract price.",
+        "confidence": 0.97
+      },
+      "consequential_excluded": {
+        "value": false,
+        "clause_ref": "5.3",
+        "page": 1,
+        "source_text": "Consequential loss. The Seller is liable for the Buyer's direct and consequential losses arising from the equipment.",
+        "confidence": 0.97
+      }
+    },
+    "other_concerns": [
+      {
+        "clause_ref": "5.2",
+        "source_text": "Liability. The Seller's total liability under this Agreement is limited to 150% of the contract price.",
+        "text": "Liability cap of 150% of contract price is above the typical 100% cap."
+      },
+      {
+        "clause_ref": "5.3",
+        "source_text": "Consequential loss. The Seller is liable for the Buyer's direct and consequential losses arising from the equipment.",
+        "text": "Seller accepts liability for consequential losses, which is unusual and conflicts with typical exclusion of indirect damages. Combined with the 150% cap, exposure is substantial."
+      }
+    ]
+  },
+  "dsbu_result": {
+    "business_unit": "DSBU",
+    "list_price_usd": null,
+    "deviations": [
+      {
+        "id": "ld_cap",
+        "term": "Liquidated damages",
+        "category": "legal",
+        "severity": "major",
+        "standard": "capped at 5%",
+        "quoted": "capped at 8%",
+        "clause_ref": "5.1",
+        "page": 1,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+        "dollar_impact": null,
+        "impact_kind": null,
+        "function": "Legal",
+        "points": 15,
+        "fix": {
+          "ld_cap": "5"
+        }
+      },
+      {
+        "id": "liability_cap",
+        "term": "Limitation of liability",
+        "category": "legal",
+        "severity": "major",
+        "standard": "at most 100% of contract value",
+        "quoted": "150% of contract value",
+        "clause_ref": "5.2",
+        "page": 1,
+        "source_text": "Liability. The Seller's total liability under this Agreement is limited to 150% of the contract price.",
+        "dollar_impact": null,
+        "impact_kind": null,
+        "function": "Legal",
+        "points": 15,
+        "fix": {
+          "liability": "100"
+        }
+      },
+      {
+        "id": "consequential_damages",
+        "term": "Consequential damages",
+        "category": "legal",
+        "severity": "major",
+        "standard": "excluded",
+        "quoted": "not excluded",
+        "clause_ref": "5.3",
+        "page": 1,
+        "source_text": "Consequential loss. The Seller is liable for the Buyer's direct and consequential losses arising from the equipment.",
+        "dollar_impact": null,
+        "impact_kind": null,
+        "function": "Legal",
+        "points": 15,
+        "fix": {}
+      }
+    ],
+    "score": 25,
+    "band": "amber",
+    "band_approver": "Sales Director",
+    "required_signoffs": [
+      "Legal"
+    ],
+    "worst_severity": "major",
+    "score_breakdown": {
+      "category_points": {
+        "legal": 45
+      },
+      "category_capped": {
+        "legal": 17
+      },
+      "exposure_usd": 0,
+      "exposure_bonus": 0.0
+    },
+    "totals": {
+      "margin_at_risk": 0,
+      "advance_shortfall": 0
+    }
+  },
+  "dsbu_redlines": [
+    {
+      "id": "rl-ld_cap",
+      "deviation_id": "ld_cap",
+      "term": "Liquidated damages",
+      "severity": "major",
+      "clause_ref": "5.1",
+      "page": 1,
+      "original": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+      "replacement": "Liquidated damages for delay are the sole remedy for delay and are capped at 5% of the contract price.",
+      "note": "Cap liquidated damages at 5% and make them the sole remedy for delay.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    },
+    {
+      "id": "rl-liability_cap",
+      "deviation_id": "liability_cap",
+      "term": "Limitation of liability",
+      "severity": "major",
+      "clause_ref": "5.2",
+      "page": 1,
+      "original": "Liability. The Seller's total liability under this Agreement is limited to 150% of the contract price.",
+      "replacement": "The Seller's total liability under this Agreement is limited to 100% of the contract price.",
+      "note": "Add an overall liability cap of 100% of contract value.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    },
+    {
+      "id": "rl-consequential_damages",
+      "deviation_id": "consequential_damages",
+      "term": "Consequential damages",
+      "severity": "major",
+      "clause_ref": "5.3",
+      "page": 1,
+      "original": "Consequential loss. The Seller is liable for the Buyer's direct and consequential losses arising from the equipment.",
+      "replacement": "Neither party is liable to the other for indirect, special or consequential damages, including loss of profit, loss of production or loss of business.",
+      "note": "Add the mutual consequential-damages exclusion.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    }
+  ]
+}

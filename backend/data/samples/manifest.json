@@ -1,0 +1,30 @@
+[
+  {
+    "id": "quote_a",
+    "label": "Quote A - clean (PDF)",
+    "file": "quote_a_clean.pdf",
+    "format": "pdf",
+    "description": "Standard terms throughout. Expect green and auto-approve."
+  },
+  {
+    "id": "quote_b",
+    "label": "Quote B - moderate (Word)",
+    "file": "quote_b_moderate.docx",
+    "format": "docx",
+    "description": "8% discount and net 60. Expect amber."
+  },
+  {
+    "id": "quote_c",
+    "label": "Quote C - high risk (pasted email)",
+    "file": "quote_c_high_risk_email.txt",
+    "format": "email",
+    "description": "14% discount, 10% advance, 24-month warranty with labor and wear parts, uncapped LDs, and a buried indemnity clause. Expect red, about 78."
+  },
+  {
+    "id": "tc_annex",
+    "label": "Contract T&C annex (Word)",
+    "file": "tc_annex_contract.docx",
+    "format": "docx",
+    "description": "Legal terms only. Shows the same engine checking contract T&Cs."
+  }
+]

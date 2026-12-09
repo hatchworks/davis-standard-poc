@@ -1,0 +1,69 @@
+# Hand-written expectations, independent of the rules engine. Business unit: DSBU.
+samples:
+  quote_a:
+    deviations: []
+    band: green
+  quote_b:
+    deviations:
+    - discount_pct
+    - net_days
+    band: amber
+  quote_c:
+    deviations:
+    - discount_pct
+    - advance_pct
+    - warranty_term
+    - warranty_labor
+    - warranty_wear_parts
+    - ld_cap
+    - liability_cap
+    - consequential_damages
+    band: red
+    score: 78
+  tc_annex:
+    deviations:
+    - ld_cap
+    - liability_cap
+    - consequential_damages
+variants:
+  v01_minor_discount:
+    deviations:
+    - discount_pct
+  v02_net_75:
+    deviations:
+    - net_days
+  v03_low_advance:
+    deviations:
+    - advance_pct
+  v04_retention_15:
+    deviations:
+    - retention_pct
+  v05_no_deemed_acceptance:
+    deviations:
+    - deemed_acceptance
+  v06_warranty_labor:
+    deviations:
+    - warranty_labor
+  v07_screws_covered:
+    deviations:
+    - warranty_screws_barrels_dies
+  v08_output_no_tolerance:
+    deviations:
+    - output_guarantee_tolerance
+  v09_liability_missing:
+    deviations:
+    - liability_cap
+    - consequential_damages
+  v10_ld_incoterms_validity:
+    deviations:
+    - ld_cap
+    - incoterms
+    - price_validity
+  v11_fuzzy_long_warranty:
+    deviations:
+    - warranty_term
+  v12_mixed:
+    deviations:
+    - discount_pct
+    - net_days
+    - advance_pct

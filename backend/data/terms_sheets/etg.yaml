@@ -1,0 +1,44 @@
+# ALL VALUES ARE INVENTED for the demo. Nothing here comes from Davis-Standard.
+business_unit: ETG
+label: "ETG terms sheet (invented for the demo)"
+standards:
+  discount_pct:
+    standard: 7
+    minor_band: 2
+    red: 12
+  advance_pct:
+    standard: 25
+    critical_below: 15
+  retention_pct:
+    max: 15
+  net_days:
+    max: 60
+    critical_above: 90
+  deemed_acceptance_required: true
+  warranty:
+    commissioning_months: 15
+    shipment_months: 21
+    critical_multiple: 2
+    allow_labor: false
+    allow_wear_parts: false
+    allow_screws_barrels_dies: false
+    output_guarantee_needs_tolerance: true
+  ld_cap_pct:
+    max: 7
+  liability_cap_pct:
+    max: 100
+  consequential_damages_must_be_excluded: true
+  price_validity_days:
+    max: 60
+  incoterms_allowed: [EXW, FCA, FOB, CIF, CPT]
+scoring:
+  severity_points: {minor: 5, major: 15, critical: 30}
+  category_cap: {commercial: 17, payment: 17, warranty: 17, legal: 17}
+  exposure_bonus_max: 15
+  exposure_scale_usd: 650000
+  floor_for_major_or_critical: 25
+  green_max: 24
+  amber_max: 59
+approvers:
+  band: {green: "Auto-approve", amber: "Sales Director", red: "VP / CFO"}
+  function: {commercial: "Sales Director", payment: "Finance", warranty: "Product engineering + VP", legal: "Legal"}

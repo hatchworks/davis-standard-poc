@@ -1,0 +1,289 @@
+{
+  "id": "v12_mixed",
+  "label": "Variant v12 mixed",
+  "filename": "v12_mixed.txt",
+  "doc_key": "41b793410f8a1fb0",
+  "extraction_source": "claude-live",
+  "extraction": {
+    "meta": {
+      "customer": "Marta",
+      "supplier": "Norvane Extrusion Systems",
+      "list_price_usd": 2400000
+    },
+    "terms": {
+      "list_price_usd": {
+        "value": 2400000,
+        "clause_ref": "¶3",
+        "page": 1,
+        "source_text": "Equipment. One (1) 7-layer blown-film line, Model NX-3200, per Technical Specification TS-2291. List price USD 2,400,000.",
+        "confidence": 0.99
+      },
+      "discount_pct": {
+        "value": 9,
+        "clause_ref": "¶4",
+        "page": 1,
+        "source_text": "Discount. Seller grants a discount of 9% off list price, for a net price of USD 2,184,000.",
+        "confidence": 0.99
+      },
+      "advance_pct": {
+        "value": 25,
+        "clause_ref": "¶5",
+        "page": 1,
+        "source_text": "Payment schedule. 25% of the net price with order, 65% before shipment following successful factory acceptance test, and 10% at commissioning.",
+        "confidence": 0.98
+      },
+      "retention_pct": {
+        "value": 10,
+        "clause_ref": "¶5",
+        "page": 1,
+        "source_text": "Payment schedule. 25% of the net price with order, 65% before shipment following successful factory acceptance test, and 10% at commissioning.",
+        "confidence": 0.95
+      },
+      "net_days": {
+        "value": 60,
+        "clause_ref": "¶6",
+        "page": 1,
+        "source_text": "Invoice terms. Invoices are payable net 60 days from invoice date.",
+        "confidence": 0.98
+      },
+      "payment_tied_to_acceptance": {
+        "value": true,
+        "clause_ref": "¶7",
+        "page": 1,
+        "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+        "confidence": 0.97
+      },
+      "deemed_acceptance": {
+        "value": true,
+        "clause_ref": "¶7",
+        "page": 1,
+        "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+        "confidence": 0.98
+      },
+      "warranty_months_commissioning": {
+        "value": 12,
+        "clause_ref": "¶9",
+        "page": 1,
+        "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+        "confidence": 0.97
+      },
+      "warranty_months_shipment": {
+        "value": 18,
+        "clause_ref": "¶9",
+        "page": 1,
+        "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+        "confidence": 0.97
+      },
+      "warranty_labor_included": {
+        "value": false,
+        "clause_ref": "¶10",
+        "page": 1,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.98
+      },
+      "warranty_wear_parts_covered": {
+        "value": false,
+        "clause_ref": "¶10",
+        "page": 1,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.98
+      },
+      "warranty_screws_barrels_dies_covered": {
+        "value": false,
+        "clause_ref": "¶10",
+        "page": 1,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.98
+      },
+      "output_guarantee": {
+        "value": true,
+        "clause_ref": "¶11",
+        "page": 1,
+        "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+        "confidence": 0.98
+      },
+      "output_guarantee_has_tolerance": {
+        "value": true,
+        "clause_ref": "¶11",
+        "page": 1,
+        "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+        "confidence": 0.9
+      },
+      "ld_present": {
+        "value": true,
+        "clause_ref": "5.1",
+        "page": 1,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.99
+      },
+      "ld_cap_pct": {
+        "value": 5,
+        "clause_ref": "5.1",
+        "page": 1,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.99
+      },
+      "liability_cap_pct": {
+        "value": 100,
+        "clause_ref": "5.2",
+        "page": 1,
+        "source_text": "Liability. The Seller's total liability under this Agreement is limited to 100% of the contract price.",
+        "confidence": 0.99
+      },
+      "consequential_excluded": {
+        "value": true,
+        "clause_ref": "5.3",
+        "page": 1,
+        "source_text": "Consequential loss. Neither party is liable for indirect, special or consequential damages, including loss of profit or production.",
+        "confidence": 0.99
+      },
+      "incoterms": {
+        "value": "FCA",
+        "clause_ref": "¶8",
+        "page": 1,
+        "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+        "confidence": 0.99
+      },
+      "price_validity_days": {
+        "value": 60,
+        "clause_ref": "¶8",
+        "page": 1,
+        "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+        "confidence": 0.99
+      }
+    },
+    "other_concerns": [
+      {
+        "clause_ref": "¶7",
+        "text": "Final 10% payment is conditional on the Buyer's signed acceptance certificate, though deemed acceptance after 15 days of commissioning being offered mitigates this.",
+        "source_text": "Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity."
+      },
+      {
+        "clause_ref": "¶5",
+        "text": "65% of price is payable before shipment only after a successful factory acceptance test, so payment is conditional on FAT.",
+        "source_text": "65% before shipment following successful factory acceptance test"
+      }
+    ]
+  },
+  "dsbu_result": {
+    "business_unit": "DSBU",
+    "list_price_usd": 2400000.0,
+    "deviations": [
+      {
+        "id": "discount_pct",
+        "term": "Discount off list",
+        "category": "commercial",
+        "severity": "major",
+        "standard": "up to 5%",
+        "quoted": "9%",
+        "clause_ref": "¶4",
+        "page": 1,
+        "source_text": "Discount. Seller grants a discount of 9% off list price, for a net price of USD 2,184,000.",
+        "dollar_impact": 96000,
+        "impact_kind": "margin given away beyond standard",
+        "function": "Sales Director",
+        "points": 15,
+        "fix": {}
+      },
+      {
+        "id": "advance_pct",
+        "term": "Advance payment",
+        "category": "payment",
+        "severity": "major",
+        "standard": "30% with order",
+        "quoted": "25% with order",
+        "clause_ref": "¶5",
+        "page": 1,
+        "source_text": "Payment schedule. 25% of the net price with order, 65% before shipment following successful factory acceptance test, and 10% at commissioning.",
+        "dollar_impact": 120000,
+        "impact_kind": "less cash up front than standard",
+        "function": "Finance",
+        "points": 15,
+        "fix": {
+          "gap": "5"
+        }
+      },
+      {
+        "id": "net_days",
+        "term": "Payment term",
+        "category": "payment",
+        "severity": "major",
+        "standard": "net 45 days",
+        "quoted": "net 60 days",
+        "clause_ref": "¶6",
+        "page": 1,
+        "source_text": "Invoice terms. Invoices are payable net 60 days from invoice date.",
+        "dollar_impact": null,
+        "impact_kind": null,
+        "function": "Finance",
+        "points": 15,
+        "fix": {}
+      }
+    ],
+    "score": 36,
+    "band": "amber",
+    "band_approver": "Sales Director",
+    "required_signoffs": [
+      "Sales Director",
+      "Finance"
+    ],
+    "worst_severity": "major",
+    "score_breakdown": {
+      "category_points": {
+        "commercial": 15,
+        "payment": 30
+      },
+      "category_capped": {
+        "commercial": 15,
+        "payment": 17
+      },
+      "exposure_usd": 216000,
+      "exposure_bonus": 4.2
+    },
+    "totals": {
+      "margin_at_risk": 96000,
+      "advance_shortfall": 120000
+    }
+  },
+  "dsbu_redlines": [
+    {
+      "id": "rl-discount_pct",
+      "deviation_id": "discount_pct",
+      "term": "Discount off list",
+      "severity": "major",
+      "clause_ref": "¶4",
+      "page": 1,
+      "original": "Discount. Seller grants a discount of 9% off list price, for a net price of USD 2,184,000.",
+      "replacement": "Pricing. The price is the Seller's list price less a discount of 5%. No further discount, rebate or credit applies unless agreed in writing by the Seller.",
+      "note": "Hold the discount at 5%. If the customer needs more, trade up to 2 points of discount for an advance payment of at least 30%.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    },
+    {
+      "id": "rl-advance_pct",
+      "deviation_id": "advance_pct",
+      "term": "Advance payment",
+      "severity": "major",
+      "clause_ref": "¶5",
+      "page": 1,
+      "original": "Payment schedule. 25% of the net price with order, 65% before shipment following successful factory acceptance test, and 10% at commissioning.",
+      "replacement": "Payment. 30% of the contract price is due with order, 60% before shipment following successful factory acceptance test, and the balance at commissioning.",
+      "note": "Advance is 5 points below standard. Offer a small price concession only in exchange for moving to 30% with order.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    },
+    {
+      "id": "rl-net_days",
+      "deviation_id": "net_days",
+      "term": "Payment term",
+      "severity": "major",
+      "clause_ref": "¶6",
+      "page": 1,
+      "original": "Invoice terms. Invoices are payable net 60 days from invoice date.",
+      "replacement": "Invoices are payable net 45 days from the invoice date.",
+      "note": "Move to net 45. If the customer insists on longer terms, price the extra days into the quote.",
+      "status": "pending",
+      "drafted_by": "clause library"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "supplier": "Norvane Extrusion Systems",
+    "customer": "Pellmoor Packaging Group",
+    "list_price_usd": null
+  },
+  "terms": {
+    "ld_present": {
+      "value": true,
+      "clause_ref": "5.1",
+      "page": 1,
+      "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+      "confidence": 0.95
+    },
+    "ld_cap_pct": {
+      "value": 8,
+      "clause_ref": "5.1",
+      "page": 1,
+      "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 8% of the contract price, and are the sole remedy for delay.",
+      "confidence": 0.95
+    },
+    "liability_cap_pct": {
+      "value": 150,
+      "clause_ref": "5.2",
+      "page": 1,
+      "source_text": "Liability. The Seller's total liability under this Agreement is limited to 150% of the contract price.",
+      "confidence": 0.95
+    },
+    "consequential_excluded": {
+      "value": false,
+      "clause_ref": "5.3",
+      "page": 1,
+      "source_text": "Consequential loss. The Seller is liable for the Buyer's direct and consequential losses arising from the equipment.",
+      "confidence": 0.95
+    }
+  },
+  "other_concerns": []
+}

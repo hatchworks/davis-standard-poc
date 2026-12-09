@@ -1,0 +1,204 @@
+{
+  "id": "quote_a",
+  "label": "Quote A - clean (PDF)",
+  "filename": "quote_a_clean.pdf",
+  "doc_key": "7614772f306022a1",
+  "extraction_source": "claude-live",
+  "extraction": {
+    "meta": {
+      "customer": "Pellmoor Packaging Group",
+      "supplier": "Norvane Extrusion Systems",
+      "list_price_usd": 2400000
+    },
+    "terms": {
+      "list_price_usd": {
+        "value": 2400000,
+        "clause_ref": "1.1",
+        "page": 1,
+        "source_text": "Equipment. One (1) 7-layer blown-film line, Model NX-3200, per Technical Specification TS-2291. List price USD 2,400,000.",
+        "confidence": 0.99
+      },
+      "discount_pct": {
+        "value": 4,
+        "clause_ref": "1.2",
+        "page": 1,
+        "source_text": "Discount. Seller grants a discount of 4% off list price, for a net price of USD 2,304,000.",
+        "confidence": 0.99
+      },
+      "advance_pct": {
+        "value": 30,
+        "clause_ref": "2.1",
+        "page": 1,
+        "source_text": "Payment schedule. 30% of the net price with order, 60% before shipment following successful factory acceptance test, and 10% at commissioning.",
+        "confidence": 0.98
+      },
+      "retention_pct": {
+        "value": 10,
+        "clause_ref": "2.1",
+        "page": 1,
+        "source_text": "Payment schedule. 30% of the net price with order, 60% before shipment following successful factory acceptance test, and 10% at commissioning.",
+        "confidence": 0.95
+      },
+      "net_days": {
+        "value": 30,
+        "clause_ref": "2.2",
+        "page": 1,
+        "source_text": "Invoice terms. Invoices are payable net 30 days from invoice date.",
+        "confidence": 0.99
+      },
+      "payment_tied_to_acceptance": {
+        "value": true,
+        "clause_ref": "2.3",
+        "page": 1,
+        "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+        "confidence": 0.97
+      },
+      "deemed_acceptance": {
+        "value": true,
+        "clause_ref": "2.3",
+        "page": 1,
+        "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+        "confidence": 0.99
+      },
+      "warranty_months_commissioning": {
+        "value": 12,
+        "clause_ref": "4.1",
+        "page": 2,
+        "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+        "confidence": 0.97
+      },
+      "warranty_months_shipment": {
+        "value": 18,
+        "clause_ref": "4.1",
+        "page": 2,
+        "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+        "confidence": 0.97
+      },
+      "warranty_labor_included": {
+        "value": false,
+        "clause_ref": "4.2",
+        "page": 2,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.99
+      },
+      "warranty_wear_parts_covered": {
+        "value": false,
+        "clause_ref": "4.2",
+        "page": 2,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.99
+      },
+      "warranty_screws_barrels_dies_covered": {
+        "value": false,
+        "clause_ref": "4.2",
+        "page": 2,
+        "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+        "confidence": 0.99
+      },
+      "output_guarantee": {
+        "value": true,
+        "clause_ref": "4.3",
+        "page": 2,
+        "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+        "confidence": 0.99
+      },
+      "output_guarantee_has_tolerance": {
+        "value": true,
+        "clause_ref": "4.3",
+        "page": 2,
+        "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+        "confidence": 0.8
+      },
+      "ld_present": {
+        "value": true,
+        "clause_ref": "5.1",
+        "page": 3,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.99
+      },
+      "ld_cap_pct": {
+        "value": 5,
+        "clause_ref": "5.1",
+        "page": 3,
+        "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+        "confidence": 0.99
+      },
+      "liability_cap_pct": {
+        "value": 100,
+        "clause_ref": "5.2",
+        "page": 3,
+        "source_text": "Liability. The Seller's total liability under this Agreement is limited to 100% of the contract price.",
+        "confidence": 0.99
+      },
+      "consequential_excluded": {
+        "value": true,
+        "clause_ref": "5.3",
+        "page": 3,
+        "source_text": "Consequential loss. Neither party is liable for indirect, special or consequential damages, including loss of profit or production.",
+        "confidence": 0.99
+      },
+      "incoterms": {
+        "value": "FCA",
+        "clause_ref": "3.1",
+        "page": 2,
+        "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+        "confidence": 0.99
+      },
+      "price_validity_days": {
+        "value": 60,
+        "clause_ref": "3.1",
+        "page": 2,
+        "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+        "confidence": 0.99
+      }
+    },
+    "other_concerns": [
+      {
+        "text": "Warranty runs from the earlier of 12 months after commissioning or 18 months after shipment ('whichever occurs first'), so the effective coverage can be shorter than 12 months from commissioning if commissioning is delayed.",
+        "clause_ref": "4.1",
+        "source_text": "The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first."
+      },
+      {
+        "text": "Warranty is limited to replacement parts only; labor and site costs are excluded.",
+        "clause_ref": "4.2",
+        "source_text": "The warranty covers replacement parts only; labor and site costs are excluded."
+      },
+      {
+        "text": "60% of the price is due before shipment and depends on a successful factory acceptance test. This is a second payment milestone tied to acceptance, in addition to the final payment.",
+        "clause_ref": "2.1",
+        "source_text": "60% before shipment following successful factory acceptance test"
+      },
+      {
+        "text": "Liquidated damages are the sole remedy for delay. This favours the seller. The 5% cap is stated.",
+        "clause_ref": "5.1",
+        "source_text": "are the sole remedy for delay."
+      },
+      {
+        "text": "The output guarantee refers to 'agreed test conditions' but the quote doesn't specify them. The test conditions need to be confirmed.",
+        "clause_ref": "4.3",
+        "source_text": "Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%."
+      }
+    ]
+  },
+  "dsbu_result": {
+    "business_unit": "DSBU",
+    "list_price_usd": 2400000.0,
+    "deviations": [],
+    "score": 0,
+    "band": "green",
+    "band_approver": "Auto-approve",
+    "required_signoffs": [],
+    "worst_severity": null,
+    "score_breakdown": {
+      "category_points": {},
+      "category_capped": {},
+      "exposure_usd": 0,
+      "exposure_bonus": 0.0
+    },
+    "totals": {
+      "margin_at_risk": 0,
+      "advance_shortfall": 0
+    }
+  },
+  "dsbu_redlines": []
+}

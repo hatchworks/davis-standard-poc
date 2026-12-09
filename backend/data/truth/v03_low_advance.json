@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "supplier": "Norvane Extrusion Systems",
+    "customer": "Pellmoor Packaging Group",
+    "list_price_usd": 2400000
+  },
+  "terms": {
+    "list_price_usd": {
+      "value": 2400000,
+      "clause_ref": "¶3",
+      "page": 1,
+      "source_text": "Equipment. One (1) 7-layer blown-film line, Model NX-3200, per Technical Specification TS-2291. List price USD 2,400,000.",
+      "confidence": 0.95
+    },
+    "discount_pct": {
+      "value": 4,
+      "clause_ref": "¶4",
+      "page": 1,
+      "source_text": "Discount. Seller grants a discount of 4% off list price, for a net price of USD 2,304,000.",
+      "confidence": 0.95
+    },
+    "advance_pct": {
+      "value": 20,
+      "clause_ref": "¶5",
+      "page": 1,
+      "source_text": "Payment schedule. 20% of the net price with order, 70% before shipment following successful factory acceptance test, and 10% at commissioning.",
+      "confidence": 0.95
+    },
+    "retention_pct": {
+      "value": 10,
+      "clause_ref": "¶5",
+      "page": 1,
+      "source_text": "Payment schedule. 20% of the net price with order, 70% before shipment following successful factory acceptance test, and 10% at commissioning.",
+      "confidence": 0.95
+    },
+    "net_days": {
+      "value": 30,
+      "clause_ref": "¶6",
+      "page": 1,
+      "source_text": "Invoice terms. Invoices are payable net 30 days from invoice date.",
+      "confidence": 0.95
+    },
+    "payment_tied_to_acceptance": {
+      "value": true,
+      "clause_ref": "¶7",
+      "page": 1,
+      "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+      "confidence": 0.95
+    },
+    "deemed_acceptance": {
+      "value": true,
+      "clause_ref": "¶7",
+      "page": 1,
+      "source_text": "Acceptance. Final payment is due on the Buyer's signed acceptance certificate. Equipment is deemed accepted 15 days after commissioning is offered if the Buyer has not notified a material non-conformity.",
+      "confidence": 0.95
+    },
+    "incoterms": {
+      "value": "FCA",
+      "clause_ref": "¶8",
+      "page": 1,
+      "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+      "confidence": 0.95
+    },
+    "price_validity_days": {
+      "value": 60,
+      "clause_ref": "¶8",
+      "page": 1,
+      "source_text": "Delivery. FCA (Incoterms 2020), Seller's works. Quotation valid 60 days from its date.",
+      "confidence": 0.95
+    },
+    "warranty_months_commissioning": {
+      "value": 12,
+      "clause_ref": "¶9",
+      "page": 1,
+      "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+      "confidence": 0.95
+    },
+    "warranty_months_shipment": {
+      "value": 18,
+      "clause_ref": "¶9",
+      "page": 1,
+      "source_text": "Warranty. The Seller warrants the equipment for 12 months from commissioning or 18 months from shipment, whichever occurs first.",
+      "confidence": 0.95
+    },
+    "warranty_labor_included": {
+      "value": false,
+      "clause_ref": "¶10",
+      "page": 1,
+      "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+      "confidence": 0.95
+    },
+    "warranty_wear_parts_covered": {
+      "value": false,
+      "clause_ref": "¶10",
+      "page": 1,
+      "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+      "confidence": 0.95
+    },
+    "warranty_screws_barrels_dies_covered": {
+      "value": false,
+      "clause_ref": "¶10",
+      "page": 1,
+      "source_text": "Coverage. The warranty covers replacement parts only; labor and site costs are excluded. Wear parts and consumables are excluded. Screws, barrels and dies are excluded.",
+      "confidence": 0.95
+    },
+    "output_guarantee": {
+      "value": true,
+      "clause_ref": "¶11",
+      "page": 1,
+      "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+      "confidence": 0.95
+    },
+    "output_guarantee_has_tolerance": {
+      "value": true,
+      "clause_ref": "¶11",
+      "page": 1,
+      "source_text": "Output guarantee. Seller guarantees 1,450 kg/h at the agreed test conditions, with a tolerance of plus or minus 3%.",
+      "confidence": 0.95
+    },
+    "ld_present": {
+      "value": true,
+      "clause_ref": "5.1",
+      "page": 1,
+      "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+      "confidence": 0.95
+    },
+    "ld_cap_pct": {
+      "value": 5,
+      "clause_ref": "5.1",
+      "page": 1,
+      "source_text": "Delay. Liquidated damages for delay are 0.5% of the contract price per full week of delay, capped at 5% of the contract price, and are the sole remedy for delay.",
+      "confidence": 0.95
+    },
+    "liability_cap_pct": {
+      "value": 100,
+      "clause_ref": "5.2",
+      "page": 1,
+      "source_text": "Liability. The Seller's total liability under this Agreement is limited to 100% of the contract price.",
+      "confidence": 0.95
+    },
+    "consequential_excluded": {
+      "value": true,
+      "clause_ref": "5.3",
+      "page": 1,
+      "source_text": "Consequential loss. Neither party is liable for indirect, special or consequential damages, including loss of profit or production.",
+      "confidence": 0.95
+    }
+  },
+  "other_concerns": []
+}

@@ -1,0 +1,46 @@
+# Standard replacement wording. Placeholders are filled from the active terms sheet. INVENTED for the demo.
+discount_pct:
+  clause: "Pricing. The price is the Seller's list price less a discount of {discount}%. No further discount, rebate or credit applies unless agreed in writing by the Seller."
+  note: "Hold the discount at {discount}%. If the customer needs more, trade up to 2 points of discount for an advance payment of at least {advance}%."
+advance_pct:
+  clause: "Payment. {advance}% of the contract price is due with order, 60% before shipment following successful factory acceptance test, and the balance at commissioning."
+  note: "Advance is {gap} points below standard. Offer a small price concession only in exchange for moving to {advance}% with order."
+retention_pct:
+  clause: "Retention. No more than {retention}% of the contract price may be withheld, payable on commissioning or on the deemed acceptance date, whichever is earlier."
+  note: "Cap the held-back amount at {retention}%. Offer a retention bond if the customer needs more protection."
+net_days:
+  clause: "Invoices are payable net {net_days} days from the invoice date."
+  note: "Move to net {net_days}. If the customer insists on longer terms, price the extra days into the quote."
+deemed_acceptance:
+  clause: "Acceptance. Equipment is deemed accepted on the earlier of (a) signed acceptance and (b) 15 days after commissioning is offered, unless the Buyer notifies the Seller in writing of a material non-conformity within that period."
+  note: "Payment must not wait on a customer signature. Add the deemed-acceptance clause."
+warranty_term:
+  clause: "Warranty. The Seller warrants the equipment for {warranty_c} months from commissioning or {warranty_s} months from shipment, whichever occurs first."
+  note: "Return to the standard warranty period. Offer a paid extended warranty option instead."
+warranty_labor:
+  clause: "The warranty covers replacement parts only. Labor, travel and site costs are excluded."
+  note: "Labor is outside the standard warranty. Offer a paid service package."
+warranty_wear_parts:
+  clause: "Wear parts and consumables are excluded from the warranty."
+  note: "Wear parts are never covered. Offer a spare-parts kit at list price."
+warranty_screws_barrels_dies:
+  clause: "Screws, barrels and dies are excluded from the warranty because their life depends on the materials processed."
+  note: "Process-dependent components cannot be warranted. Offer a wear-life estimate instead."
+output_guarantee_tolerance:
+  clause: "Any output guarantee is stated at the agreed test conditions and is subject to a tolerance of plus or minus 3%."
+  note: "Add a test condition and tolerance to the output guarantee. Product engineering should review the guaranteed figure."
+ld_cap:
+  clause: "Liquidated damages for delay are the sole remedy for delay and are capped at {ld_cap}% of the contract price."
+  note: "Cap liquidated damages at {ld_cap}% and make them the sole remedy for delay."
+liability_cap:
+  clause: "The Seller's total liability under this Agreement is limited to {liability}% of the contract price."
+  note: "Add an overall liability cap of {liability}% of contract value."
+consequential_damages:
+  clause: "Neither party is liable to the other for indirect, special or consequential damages, including loss of profit, loss of production or loss of business."
+  note: "Add the mutual consequential-damages exclusion."
+incoterms:
+  clause: "Delivery is {incoterm} (Incoterms 2020) at the Seller's named place."
+  note: "Move to one of the approved Incoterms: {incoterms_allowed}."
+price_validity:
+  clause: "This quotation is valid for {validity} days from its date."
+  note: "Shorten price validity to {validity} days, because steel and component costs move."
